@@ -1,0 +1,18 @@
+PackageIdentifier: ITPrise.Studio
+PackageVersion: 26.12.2203
+MinimumOSVersion: 10.0.0.0
+InstallerType: wix
+Scope: machine
+Installers:
+- Architecture: x64
+  InstallerUrl: https://github.com/itprise/winget/releases/download/v26.12.2203/Studio_26.12.2203_x64_en-US.msi
+  InstallerSha256: FBF2D6275E1212DFA5913238001D46CE21AF7163B19DE532E2C57B2357E182C6
+  ProductCode: '{120886BA-9549-4C8D-A4E4-EDC27C1FC30B}'
+  AppsAndFeaturesEntries:
+  - DisplayName: Studio
+    Publisher: ITPrise AG
+    DisplayVersion: 26.12.2203
+    ProductCode: '{120886BA-9549-4C8D-A4E4-EDC27C1FC30B}'
+    UpgradeCode: '{DA3C19A9-C67B-5300-A0E7-BF4EFB1EEB52}'
+ManifestType: installer
+ManifestVersion: 1.6.0
